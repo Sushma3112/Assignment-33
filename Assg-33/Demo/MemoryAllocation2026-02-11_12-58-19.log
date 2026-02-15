@@ -1,0 +1,57 @@
+__________________________________________________
+----  Memory Allocation Feature -----
+Log created at : Wed Feb 11 12:58:19 2026
+__________________________________________________
+----------------- System Report ------------------
+RAM usage : 83.8 %
+__________________________________________________
+PId: 18900 %
+Process Name: dwm.exe %
+Memory % : 6.85
+Rss Memory % : 554.39
+Vms Memory % : 2298.34
+PId: 18012 %
+Process Name: Code.exe %
+Memory % : 3.64
+Rss Memory % : 294.58
+Vms Memory % : 619.39
+PId: 1112 %
+Process Name: Code.exe %
+Memory % : 3.56
+Rss Memory % : 288.33
+Vms Memory % : 296.90
+PId: 3300 %
+Process Name: MsMpEng.exe %
+Memory % : 3.46
+Rss Memory % : 280.12
+Vms Memory % : 381.95
+PId: 14916 %
+Process Name: chrome.exe %
+Memory % : 3.32
+Rss Memory % : 268.58
+Vms Memory % : 218.15
+PId: 2756 %
+Process Name: MemCompression %
+Memory % : 2.93
+Rss Memory % : 237.50
+Vms Memory % : 2.32
+PId: 2820 %
+Process Name: chrome.exe %
+Memory % : 2.62
+Rss Memory % : 211.97
+Vms Memory % : 260.42
+PId: 13116 %
+Process Name: chrome.exe %
+Memory % : 2.37
+Rss Memory % : 191.62
+Vms Memory % : 227.66
+PId: 20568 %
+Process Name: Creative Cloud UI Helper.exe %
+Memory % : 2.30
+Rss Memory % : 186.12
+Vms Memory % : 224.18
+PId: 2684 %
+Process Name: Code.exe %
+Memory % : 2.15
+Rss Memory % : 174.07
+Vms Memory % : 216.57
